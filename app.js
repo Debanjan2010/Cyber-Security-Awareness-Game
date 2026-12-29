@@ -813,7 +813,7 @@ function mountDevPhoto() {
     img.decoding = 'async';
     img.onload = () => { box.classList.add('has-img'); box.prepend(img); };
     img.onerror = () => box.classList.add('no-img');
-    img.src = box.dataset.photo || 'assets/debanjan-ghosh.jpg';
+    img.src = box.dataset.photo || 'debanjan-ghosh.jpg.jpeg';
   });
 }
 
